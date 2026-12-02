@@ -29,4 +29,7 @@ public class SupplierDemo {
   public double currentStickPosition() {
     return stickPosition;
   }
+
+  // an empty change
+  
 }
